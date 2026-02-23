@@ -1,0 +1,16 @@
+# Sensitive credentials
+token.json
+credentials.json
+processed_ids.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
